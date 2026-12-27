@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redirection — L’Art du Sport</title>
+
+  <!-- Remplace l'URL ci-dessous par la destination active -->
+  <meta http-equiv="refresh" content="0; url=https://emcoachings.fr/">
+  <link rel="canonical" href="https://emcoachings.fr/">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f171a;
+      color: #f4f7f8;
+      text-align: center;
+      padding: 24px;
+    }
+    a {
+      color: #2ec4b6;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p>Redirection en cours vers L’Art du Sport — EM Coaching…</p>
+    <p><a id="target-link" href="https://emcoachings.fr/">Continuer manuellement</a></p>
+  </main>
+
+  <script>
+    const TARGET_URL = "https://emcoachings.fr/";
+
+    try {
+      const parsed = new URL(TARGET_URL);
+      if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+        const link = document.getElementById("target-link");
+        link.href = parsed.href;
+        window.location.replace(parsed.href);
+      }
+    } catch (_) {
+      // Garde le repli HTML en cas d'URL mal formée
+    }
+  </script>
+</body>
+</html>
